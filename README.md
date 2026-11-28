@@ -7,3 +7,7 @@ AI Engineering student at the University of Alicante (Spain), bilingual in Spani
 - At university I build Python backends that serve ML models, AWS architectures and data pipelines.
 
 **Stack:** Python, SQL, FastAPI, Flask, Celery, Redis, Docker, AWS, MySQL, Postgres, n8n
+
+## Projects
+
+- [**Pose-controlled exercise game**](https://github.com/UnaiHarvey/juego-ipm): webcam game played with your whole body, using MediaPipe pose estimation (Python, OpenCV).
