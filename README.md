@@ -10,4 +10,4 @@ AI Engineering student at the University of Alicante (Spain), bilingual in Spani
 
 ## Projects
 
-- [**Pose-controlled exercise game**](https://github.com/UnaiHarvey/mediapipe-fitness-game): webcam game played with your whole body, using MediaPipe pose estimation (Python, OpenCV).
+- [**MediaPipe Fitness Game**](https://github.com/UnaiHarvey/mediapipe-fitness-game): webcam game played with your whole body, using MediaPipe pose estimation (Python, OpenCV).
