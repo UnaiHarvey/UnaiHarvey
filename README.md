@@ -14,6 +14,7 @@
 
 | Project | What it is | Built with |
 |---|---|---|
+| **[Async spam classifier with OCR](https://github.com/UnaiHarvey/async-spam-classifier-ocr)** | Inbox backend that classifies messages as spam in the background. A Celery worker reads images with an ONNX OCR pipeline, classifies the text with BERT and reports back through an HTTP callback. | FastAPI, Celery, Redis, Docker |
 | **[MediaPipe Fitness Game](https://github.com/UnaiHarvey/mediapipe-fitness-game)** | Webcam game played with your whole body. Pose estimation tracks 33 landmarks and one state machine per movement counts jumps, squats and more. | Python, MediaPipe, OpenCV |
 | **[Classifier evaluation](https://github.com/UnaiHarvey/classifier-evaluation-vertebral-column)** | Six Bayesian and non-parametric classifiers (three written from scratch) compared on balanced and imbalanced medical data with stratified cross-validation. | Python, scikit-learn, NumPy |
 
